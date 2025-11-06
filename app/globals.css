@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #05060a;
+  color: #f8fbff;
+}
+
+body {
+  min-height: 100vh;
+  font-family: theme("fontFamily.sans");
+  background: radial-gradient(circle at top left, rgba(27, 99, 255, 0.25), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(0, 224, 255, 0.2), transparent 45%),
+    #05060a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.noise-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='none'%3E%3Cfilter id='a'%3C/filter%3E%3C/svg%3E");
+  opacity: 0.05;
+  mix-blend-mode: screen;
+}
